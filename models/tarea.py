@@ -2,7 +2,7 @@ from pydantic import BaseModel, Field
 from typing import Optional, Literal
 from datetime import datetime
 from fastapi import FastAPI, HTTPException, Query
-#from fastapi.responses import JSONResponse
+from fastapi.responses import JSONResponse
 
 class TareaEntrada(BaseModel):
     titulo: str = Field(min_length=1, max_length=100)
